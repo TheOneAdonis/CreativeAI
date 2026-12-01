@@ -25,6 +25,9 @@ _bmad-output/
 .claude/
 .serena/
 node_modules/
+# Local npm-based development tooling (not a CreativeAI dependency)
+/package.json
+/package-lock.json
 .dotnet/
 .dotnet_home/
 .nuget/
